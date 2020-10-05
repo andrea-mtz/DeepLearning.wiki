@@ -4,8 +4,11 @@ I came across [this article](https://packaging.python.org/tutorials/installing-p
 I kept getting the following syntax error:
 
 `>>> python --version
+
 Traceback (most recent call last):
+
   File "<stdin>", line 1, in <module>
+
 NameError: name 'python' is not defined`
 
 
