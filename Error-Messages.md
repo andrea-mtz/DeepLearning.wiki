@@ -3,13 +3,13 @@ I am following the DeepLearnPhysics Group's installation guides and tutorials, b
 I came across [this article](https://packaging.python.org/tutorials/installing-packages/#requirements-for-installing-packages)
 I kept getting the following syntax error:
 
-`>>> python --version
+`>>> python --version`
 
-Traceback (most recent call last):
+`Traceback (most recent call last):`
 
-  File "<stdin>", line 1, in <module>
+  `File "<stdin>", line 1, in <module>`
 
-NameError: name 'python' is not defined`
+`NameError: name 'python' is not defined`
 
 
 "It’s because this command and other suggested commands in this tutorial are intended to be run in a shell (also called a terminal or console). 
